@@ -1,0 +1,1 @@
+    This page will guide how to install and configure vCenter on our exsi host
