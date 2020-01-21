@@ -1,1 +1,9 @@
-    This page will guide how to install and configure vCenter on our exsi host
+This page will guide how to install and configure vCenter on an exsi host
+    Create a windows VM to mount the VSCA appliance
+    Run the Installer
+    Configure the installer options to that of the exsi host
+
+Adding the host to a data center
+    Right click add to a data center
+Add to a cluster
+    right click add the host
