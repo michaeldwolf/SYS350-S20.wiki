@@ -1,0 +1,6 @@
+Host profiles are used to automate host configurations and ensure compliance within an enterprise. 
+
+To enable SSH through the web UI 
+    Login
+    Go to the server and click on the actions tab
+        Enable SSH
