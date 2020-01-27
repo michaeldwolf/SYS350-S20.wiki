@@ -9,3 +9,7 @@ Adding the host to a data center
     Right click add to a data center
 Add to a cluster
     right click add the host
+Automated Install
+ It is possible to have an unattended installation
+    Determine the FQDN for the name of the host. Create and A and PTR record on your DNS server.
+https://www.altaro.com/vmware/unattended-vcsa-installation/
