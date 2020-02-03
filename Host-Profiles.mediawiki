@@ -7,11 +7,12 @@ To enable SSH through the web UI
     Go to the server and click on the actions tab
         Enable SSH
 
-1. Setup and configure your reference host
-2. Create a host profile for the reference host.
-3. Attach hosts or clusters to the host profile.
-4 Check the compliance to the host profile. if all hosts are compliant with the reference host they are correctly configured.
-5. Apply the changes
+    1. Setup and configure your reference host
+    2. Create a host profile for the reference host.
+    3. Attach hosts or clusters to the host profile.
+    4 Check the compliance to the host profile. if all hosts are compliant with the reference host they are correctly 
+    configured.
+    5. Apply the changes
 
 On the shortcuts menu click the host profiles button.
     After this extract the host profile from the host that you want a profile of.
