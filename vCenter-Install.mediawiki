@@ -1,3 +1,18 @@
+Exsi install
+    Download Exsi server
+    Burn it to a bootable image using something like rufus
+    Boot to the image from bios and select "Exsi Installer"
+    Accept the Eula and than pick the disk that you want to install to
+    Confirm your settings and begin the install
+    Set you admin password
+      This should be set to something that you should remember
+          This should also be written down someplace safe!!!
+          Once the install is complete navigate to the management networking section and pick 
+          your 
+          network configuration options
+
+
+
 This page will guide how to install and configure vCenter on an exsi host
     Create a windows VM to mount the VSCA appliance
     Download the VSCA appliance
@@ -9,6 +24,8 @@ Adding the host to a data center
     Right click add to a data center
 Add to a cluster
     right click add the host
+
+
 Automated Install
  It is possible to have an unattended installation
     Determine the FQDN for the name of the host. Create and A and PTR record on your DNS server.
