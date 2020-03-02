@@ -1,0 +1,22 @@
+This is a set of instructions to follow to create a data store
+
+a. Create a vm
+b. Place the operating system in the the VM cd tray and walk through the install
+c. Make any changes that need to be made (applications, settings, etc.)
+d. Export the VM as a template
+e. Go to Menu > Policies and Profiles and click Customization Specification.
+f. Make a new Customization Specification
+g. Clone a machine from the template and start it up
+
+Here is how to do it from the CLI
+
+From CLI
+    1. C:> New-VM -Name 'VM1' –VMHost 'VMHost-1' -Datastore 'TestDatastore' -DiskGB 40 -MemoryGB 8 -NumCpu 2 -NetworkName 
+    'Virtual Machine Network
+    2. C:> New-Template -VM 'VM1' -Name "Server2012R2Template" -Datastore 'TestDatastore' -Location 'TestLocation'
+    3. To make a Customization Specification; C:> New-OSCustomizationSpec -Name 'WindowsServer2012' -FullName 
+    'TestName'.... followed by whatever else needs to be changed
+    4. To deploy a VM from a the template, along with the Customization Specification;
+    $OSSpecs = Get-OSCustomizationSpec -Name 'WindowsServer2012'
+    $VMTemplate = Get-Template -Name 'Server2012R2Template'
+    New-VM -Name 'VM1' -Template $VMTemplate -OSCustomizationSpec $OSSpec -VM1 'VM1' -Datastore 'TestDatastore
